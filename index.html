@@ -3,36 +3,44 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Portafolio de Gonzalo Lazcano, desarrollador de software y estudiante de Sistemas Computacionales Administrativos.">
+    <meta name="description" content="Portafolio de Gonzalo Lazcano, desarrollador de software y estudiante de Sistemas Computacionales Administrativos." data-en-content="Portfolio of Gonzalo Lazcano, a software developer and Administrative Computer Systems student.">
     <meta name="theme-color" content="#ffffff">
-    <title>Gonzalo Lazcano | Portafolio</title>
+    <title data-en="Gonzalo Lazcano | Portfolio">Gonzalo Lazcano | Portafolio</title>
     <link rel="stylesheet" href="estilo/estiloPrincipal.css">
     <script src="script.js" defer></script>
 </head>
 <body>
-    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <a class="skip-link" href="#contenido" data-en="Skip to content">Saltar al contenido</a>
     <header class="site-header">
-        <nav aria-label="Navegación principal">
+        <nav aria-label="Navegación principal" data-en-aria-label="Main navigation">
             <ul class="menu" id="menu-principal">
-                <li><a href="#inicio" aria-current="location">Inicio</a></li>
-                <li><a href="#perfil">Sobre mí</a></li>
-                <li><a href="#proyectos">Proyectos</a></li>
-                <li><a href="#contacto">Contacto</a></li>
+                <li><a href="#inicio" aria-current="location" data-en="Home">Inicio</a></li>
+                <li><a href="#perfil" data-en="About me">Sobre mí</a></li>
+                <li><a href="#proyectos" data-en="Projects">Proyectos</a></li>
+                <li><a href="#contacto" data-en="Contact">Contacto</a></li>
             </ul>
         </nav>
+        <button class="idioma" type="button" hidden>
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6">
+                <circle cx="12" cy="12" r="9"/>
+                <ellipse cx="12" cy="12" rx="4" ry="9"/>
+                <path d="M3 12h18"/>
+            </svg>
+            <span class="idioma-codigo">EN</span>
+        </button>
     </header>
 
     <main id="contenido" tabindex="-1">
         <section class="contenedor hero" id="inicio" aria-labelledby="nombre">
             <div class="hero-texto">
-                <h1 id="nombre">Hola, soy <span>Gonzalo Lazcano</span></h1>
+                <h1 id="nombre"><span data-en="Hi, I’m">Hola, soy</span> <span class="hero-nombre">Gonzalo Lazcano</span></h1>
                 <p class="especialidad"><span class="especialidad-texto">Desarrollador full-stack</span></p>
-                <p class="hero-descripcion">Estudio la Licenciatura en Sistemas Computacionales Administrativos. Me interesa el desarrollo full-stack y crear aplicaciones web que simplifiquen tareas cotidianas y faciliten la consulta de datos.</p>
+                <p class="hero-descripcion" data-en="I am pursuing a degree in Administrative Computer Systems. I am interested in full-stack development and building web applications that simplify everyday tasks and make data easier to access.">Estudio la Licenciatura en Sistemas Computacionales Administrativos. Me interesa el desarrollo full-stack y crear aplicaciones web que simplifiquen tareas cotidianas y faciliten la consulta de datos.</p>
                 <div class="acciones">
-                    <a class="boton boton-secundario" href="#contacto">Contactar</a>
-                    <a class="boton boton-primario" href="#proyectos">Ver proyectos</a>
+                    <a class="boton boton-secundario" href="#contacto" data-en="Get in touch">Contactar</a>
+                    <a class="boton boton-primario" href="#proyectos" data-en="View projects">Ver proyectos</a>
                 </div>
-                <ul class="hero-redes" aria-label="Redes y correo">
+                <ul class="hero-redes" aria-label="Redes y correo" data-en-aria-label="Social links and email">
                     <li><a href="https://www.linkedin.com/in/gonzalo-lazcano-0984042aa">
                         <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M20.5 2h-17A1.5 1.5 0 0 0 2 3.5v17A1.5 1.5 0 0 0 3.5 22h17a1.5 1.5 0 0 0 1.5-1.5v-17A1.5 1.5 0 0 0 20.5 2ZM8 19H5V9h3ZM6.5 7.7a1.7 1.7 0 1 1 0-3.4 1.7 1.7 0 0 1 0 3.4ZM19 19h-3v-5.1c0-1.3-.5-2-1.5-2s-1.7.8-1.7 2V19h-3V9h2.9v1.4a3.3 3.3 0 0 1 2.9-1.6c2 0 3.4 1.2 3.4 3.9Z"/></svg>
                         LinkedIn
@@ -46,35 +54,35 @@
                     </a></li>
                     <li><a href="mailto:gonzalolazcano953@gmail.com">
                         <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
-                        Correo
+                        <span data-en="Email">Correo</span>
                     </a></li>
                 </ul>
             </div>
             <div class="retrato">
-                <img src="../FotoPerfil2.png" alt="Retrato de Gonzalo Lazcano" fetchpriority="high">
+                <img src="./FotoPerfil2.png" alt="Retrato de Gonzalo Lazcano" data-en-alt="Portrait of Gonzalo Lazcano" fetchpriority="high">
             </div>
         </section>
 
         <section class="seccion perfil" id="perfil" aria-labelledby="titulo-perfil">
             <div class="contenedor perfil-inner">
-                <img class="perfil-imagen" src="../Coder.jpg" alt="Ilustración de una persona programando frente a su computadora" width="736" height="736" loading="lazy">
+                <img class="perfil-imagen" src="./Coder.jpg" alt="Ilustración de una persona programando frente a su computadora" data-en-alt="Illustration of a person coding at a computer" width="736" height="736" loading="lazy">
                 <div class="perfil-info">
-                    <h2 id="titulo-perfil">Sobre mí</h2>
+                    <h2 id="titulo-perfil" data-en="About me">Sobre mí</h2>
                     <p class="perfil-nombre"><strong>Gonzalo Lazcano</strong></p>
                     <p class="perfil-subtitulo" lang="en">Full Stack &amp; Mobile Developer</p>
-                    <p>Desarrollador de software enfocado en la creación de aplicaciones web y móviles, con experiencia en desarrollo frontend, backend, integración de APIs y gestión de bases de datos.</p>
-                    <p>Me apasiona transformar necesidades reales en soluciones tecnológicas funcionales, intuitivas y escalables. Actualmente, mi interés se centra en el desarrollo Full Stack, la inteligencia artificial y la implementación de nuevas tecnologías.</p>
+                    <p data-en="Software developer focused on web and mobile applications, with experience in frontend and backend development, API integration, and database management.">Desarrollador de software enfocado en la creación de aplicaciones web y móviles, con experiencia en desarrollo frontend, backend, integración de APIs y gestión de bases de datos.</p>
+                    <p data-en="I enjoy turning real-world needs into practical, intuitive, and scalable software. I am currently focused on full-stack development, artificial intelligence, and adopting new technologies.">Me apasiona transformar necesidades reales en soluciones tecnológicas funcionales, intuitivas y escalables. Actualmente, mi interés se centra en el desarrollo Full Stack, la inteligencia artificial y la implementación de nuevas tecnologías.</p>
                     <div class="perfil-detalles">
                         <div>
-                            <h3>Formación</h3>
+                            <h3 data-en="Education">Formación</h3>
                             <ul class="perfil-formacion">
-                                <li>Licenciatura en Sistemas Computacionales Administrativos — Universidad Veracruzana (en curso).</li>
-                                <li>Certificación en Python básico — Santander.</li>
-                                <li>Participación en IEEE Computer Society desde 2023.</li>
+                                <li data-en="Degree in Administrative Computer Systems — Universidad Veracruzana (in progress).">Licenciatura en Sistemas Computacionales Administrativos — Universidad Veracruzana (en curso).</li>
+                                <li data-en="Basic Python certification — Santander.">Certificación en Python básico — Santander.</li>
+                                <li data-en="Involved with the IEEE Computer Society since 2023.">Participación en IEEE Computer Society desde 2023.</li>
                             </ul>
                         </div>
                         <div>
-                            <h3>Habilidades técnicas</h3>
+                            <h3 data-en="Technical skills">Habilidades técnicas</h3>
                             <ul class="etiquetas habilidades">
                                 <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>TypeScript</li><li>React</li>
                                 <li>Node.js</li><li>Express.js</li><li>PHP</li><li>Python</li><li>Java</li><li>REST APIs</li>
@@ -90,62 +98,62 @@
 
         <section class="seccion proyectos" id="proyectos" aria-labelledby="titulo-proyectos">
             <div class="contenedor">
-                <h2 id="titulo-proyectos">Proyectos</h2>
+                <h2 id="titulo-proyectos" data-en="Projects">Proyectos</h2>
                 <div class="proyectos-grid">
                     <article class="proyecto">
                         <div class="proyecto-media">
-                            <img src="../Proyecto1.png" alt="Captura de Entremesa" loading="lazy">
+                            <img src="./Proyecto1.png" alt="Captura de Entremesa" data-en-alt="Screenshot of Entremesa" loading="lazy">
                         </div>
                         <div class="proyecto-texto">
-                            <span class="estado estado-completado">Completado</span>
+                            <span class="estado estado-completado" data-en="Completed">Completado</span>
                             <h3>Entremesa</h3>
-                            <p>Plataforma para agilizar la toma de pedidos en restaurantes mediante códigos QR, desarrollada en colaboración con estudiantes de Contaduría.</p>
-                            <ul class="etiquetas" aria-label="Tecnologías"><li>React</li><li>PHP</li><li>PostgreSQL</li></ul>
+                            <p data-en="A platform that streamlines restaurant ordering with QR codes, developed in collaboration with accounting students.">Plataforma para agilizar la toma de pedidos en restaurantes mediante códigos QR, desarrollada en colaboración con estudiantes de Contaduría.</p>
+                            <ul class="etiquetas" aria-label="Tecnologías" data-en-aria-label="Technologies"><li>React</li><li>PHP</li><li>PostgreSQL</li></ul>
                         </div>
                     </article>
                     <article class="proyecto">
                         <div class="proyecto-media">
-                            <img src="../Proyecto2.png" alt="Captura del Sistema de Indicadores" loading="lazy">
+                            <img src="./Proyecto2.png" alt="Captura del Sistema de Indicadores" data-en-alt="Screenshot of the Indicators System" loading="lazy">
                         </div>
                         <div class="proyecto-texto">
-                            <span class="estado estado-completado">Completado</span>
-                            <h3>Sistema de Indicadores</h3>
-                            <p>Plataforma de la Universidad Veracruzana para recopilar, analizar y consultar indicadores de consumo de agua y energía, y de residuos sólidos urbanos.</p>
-                            <ul class="etiquetas" aria-label="Tecnologías"><li>React</li><li>Node.js</li><li>MySQL</li></ul>
+                            <span class="estado estado-completado" data-en="Completed">Completado</span>
+                            <h3 data-en="Indicators System">Sistema de Indicadores</h3>
+                            <p data-en="A Universidad Veracruzana platform to collect, analyze, and explore data on water and energy use and municipal solid waste.">Plataforma de la Universidad Veracruzana para recopilar, analizar y consultar indicadores de consumo de agua y energía, y de residuos sólidos urbanos.</p>
+                            <ul class="etiquetas" aria-label="Tecnologías" data-en-aria-label="Technologies"><li>React</li><li>Node.js</li><li>MySQL</li></ul>
                         </div>
                     </article>
                     <article class="proyecto">
                         <div class="proyecto-media">
-                            <img src="../Proyecto3.png" alt="Captura de la plataforma de la Academia de Fútbol UV" loading="lazy">
+                            <img src="./Proyecto3.png" alt="Captura de la plataforma de la Academia de Fútbol UV" data-en-alt="Screenshot of the UV Football Academy platform" loading="lazy">
                         </div>
                         <div class="proyecto-texto">
-                            <span class="estado estado-completado">Completado</span>
-                            <h3>Academia de Fútbol UV</h3>
-                            <p>Plataforma para administrar inscripciones, registrar pagos y dar seguimiento a los estudiantes de la academia.</p>
-                            <ul class="etiquetas" aria-label="Tecnologías"><li>React</li><li>Node.js</li><li>MySQL</li></ul>
+                            <span class="estado estado-completado" data-en="Completed">Completado</span>
+                            <h3 data-en="UV Football Academy">Academia de Fútbol UV</h3>
+                            <p data-en="A platform for managing enrollment, recording payments, and tracking academy students.">Plataforma para administrar inscripciones, registrar pagos y dar seguimiento a los estudiantes de la academia.</p>
+                            <ul class="etiquetas" aria-label="Tecnologías" data-en-aria-label="Technologies"><li>React</li><li>Node.js</li><li>MySQL</li></ul>
                         </div>
                     </article>
                     <article class="proyecto">
                         <div class="proyecto-media">
-                            <img src="../Proyecto4.png" alt="Página principal del Repositorio CA-UV" loading="lazy">
+                            <img src="./Proyecto4.png" alt="Página principal del Repositorio CA-UV" data-en-alt="CA-UV Repository homepage" loading="lazy">
                         </div>
                         <div class="proyecto-texto">
-                            <span class="estado estado-completado">Completado</span>
-                            <h3>Repositorio CA-UV</h3>
-                            <p>Repositorio de la Facultad de Contaduría y Administración de la Universidad Veracruzana. Permite a los docentes publicar libros, revistas, artículos e información sobre redes de conectividad.</p>
-                            <ul class="etiquetas" aria-label="Tecnologías"><li>React</li><li>PHP</li><li>MySQL</li></ul>
+                            <span class="estado estado-completado" data-en="Completed">Completado</span>
+                            <h3 data-en="CA-UV Repository">Repositorio CA-UV</h3>
+                            <p data-en="A repository for the Faculty of Accounting and Administration at Universidad Veracruzana, where faculty members can publish books, journals, articles, and information about connectivity networks.">Repositorio de la Facultad de Contaduría y Administración de la Universidad Veracruzana. Permite a los docentes publicar libros, revistas, artículos e información sobre redes de conectividad.</p>
+                            <ul class="etiquetas" aria-label="Tecnologías" data-en-aria-label="Technologies"><li>React</li><li>PHP</li><li>MySQL</li></ul>
                         </div>
                     </article>
                     <article class="proyecto proyecto-movil">
                         <div class="proyecto-media">
-                            <img src="../Proyecto5.jpeg" alt="Ficha de AutoFix MX en la App Store" loading="lazy">
+                            <img src="./Proyecto5.jpeg" alt="Ficha de AutoFix MX en la App Store" data-en-alt="AutoFix MX listing on the App Store" loading="lazy">
                         </div>
                         <div class="proyecto-texto">
-                            <p class="proyecto-tipo">Aplicación móvil</p>
-                            <span class="estado estado-completado">Completado</span>
+                            <p class="proyecto-tipo" data-en="Mobile app">Aplicación móvil</p>
+                            <span class="estado estado-completado" data-en="Completed">Completado</span>
                             <h3>AutoFix MX</h3>
-                            <p>Aplicación móvil para la gestión y el seguimiento de vehículos.</p>
-                            <ul class="etiquetas" aria-label="Tecnologías"><li>PostgreSQL</li><li>TypeScript</li><li>Dart</li><li>Flutter</li></ul>
+                            <p data-en="A mobile app for managing and tracking vehicles.">Aplicación móvil para la gestión y el seguimiento de vehículos.</p>
+                            <ul class="etiquetas" aria-label="Tecnologías" data-en-aria-label="Technologies"><li>PostgreSQL</li><li>TypeScript</li><li>Dart</li><li>Flutter</li></ul>
                         </div>
                     </article>
                 </div>
@@ -155,11 +163,11 @@
         <section class="seccion contacto" id="contacto" aria-labelledby="titulo-contacto">
             <div class="contenedor contacto-inner">
                 <div>
-                    <h2 id="titulo-contacto">Hablemos</h2>
-                    <p>Si tienes un proyecto en mente o quieres conversar sobre tecnología, puedes escribirme por cualquiera de estos medios.</p>
+                    <h2 id="titulo-contacto" data-en="Let’s talk">Hablemos</h2>
+                    <p data-en="If you have a project in mind or want to talk about technology, you can reach me through any of these channels.">Si tienes un proyecto en mente o quieres conversar sobre tecnología, puedes escribirme por cualquiera de estos medios.</p>
                 </div>
                 <ul class="contacto-lista">
-                    <li><a href="mailto:gonzalolazcano953@gmail.com"><strong>Correo</strong><span>gonzalolazcano953@gmail.com</span></a></li>
+                    <li><a href="mailto:gonzalolazcano953@gmail.com"><strong data-en="Email">Correo</strong><span>gonzalolazcano953@gmail.com</span></a></li>
                     <li><a href="https://wa.me/522361032793"><strong>WhatsApp</strong><span>+52 236 103 2793</span></a></li>
                     <li><a href="https://www.linkedin.com/in/gonzalo-lazcano-0984042aa"><strong>LinkedIn</strong><span>Gonzalo Lazcano</span></a></li>
                 </ul>
@@ -168,7 +176,7 @@
     </main>
     <footer class="contenedor site-footer">
         <span>Gonzalo Lazcano</span>
-        <a href="#inicio">Volver al inicio</a>
+        <a href="#inicio" data-en="Back to top">Volver al inicio</a>
     </footer>
 </body>
 </html>

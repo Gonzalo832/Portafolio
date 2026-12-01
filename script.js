@@ -42,10 +42,15 @@ updateNavigation();
 
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 const roleText = document.querySelector('.especialidad-texto');
-const roles = [roleText.textContent, 'Desarrollador web', 'Desarrollador móvil'];
+const rolesByLanguage = {
+    es: [roleText.textContent, 'Desarrollador web', 'Desarrollador móvil'],
+    en: ['Full-stack developer', 'Web developer', 'Mobile developer']
+};
+let language = 'es';
 let roleTimer;
 
 function cycleRoles() {
+    const roles = rolesByLanguage[language];
     clearTimeout(roleTimer);
     roleText.textContent = roles[0];
     roleText.classList.toggle('is-typing', !reducedMotion.matches);
@@ -76,7 +81,54 @@ function cycleRoles() {
 }
 
 reducedMotion.addEventListener('change', cycleRoles);
-cycleRoles();
+
+const languageButton = document.querySelector('.idioma');
+const languageCode = languageButton.querySelector('.idioma-codigo');
+const languagePreference = 'portfolio-language';
+const textTranslations = Array.from(document.querySelectorAll('[data-en]'), element => ({
+    element, es: element.textContent, en: element.dataset.en
+}));
+const attributeTranslations = ['alt', 'aria-label', 'content'].flatMap(attribute =>
+    Array.from(document.querySelectorAll(`[data-en-${attribute}]`), element => ({
+        element, attribute, es: element.getAttribute(attribute), en: element.getAttribute(`data-en-${attribute}`)
+    }))
+);
+
+function setLanguage(nextLanguage) {
+    language = nextLanguage;
+    document.documentElement.lang = language;
+
+    for (const translation of textTranslations) {
+        translation.element.textContent = translation[language];
+    }
+    for (const translation of attributeTranslations) {
+        translation.element.setAttribute(translation.attribute, translation[language]);
+    }
+
+    const english = language === 'en';
+    languageCode.textContent = english ? 'ES' : 'EN';
+    languageButton.setAttribute('aria-label', english ? 'Switch to Spanish' : 'Cambiar a inglés');
+    cycleRoles();
+    scheduleNavigationUpdate();
+}
+
+try {
+    if (localStorage.getItem(languagePreference) === 'en') language = 'en';
+} catch {
+    // The toggle also works when browser storage is unavailable.
+}
+
+languageButton.addEventListener('click', () => {
+    setLanguage(language === 'es' ? 'en' : 'es');
+    try {
+        localStorage.setItem(languagePreference, language);
+    } catch {
+        // The selected language still applies to the current page.
+    }
+});
+
+setLanguage(language);
+languageButton.hidden = false;
 
 if ('IntersectionObserver' in window && !reducedMotion.matches) {
     const reveal = new IntersectionObserver(entries => {

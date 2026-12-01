@@ -9,10 +9,10 @@
 }
 
 .hero h1 { max-width: 13ch; font-size: clamp(2.6rem, 5.8vw, 4.65rem); letter-spacing: -.055em; }
-.hero h1 span { color: var(--acento); }
+.hero h1 .hero-nombre { color: var(--acento); }
 @media (forced-colors: none) {
     @supports (background-clip: text) {
-        .hero h1 span {
+        .hero h1 .hero-nombre {
             background: linear-gradient(115deg, #202b49 12%, #4862a2 85%);
             background-clip: text;
             color: transparent;

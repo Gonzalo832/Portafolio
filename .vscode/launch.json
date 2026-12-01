@@ -8,7 +8,7 @@
             "type": "editor-browser",
             "request": "launch",
             "name": "Abrir portafolio",
-            "url": "file:///${workspaceFolder}/screens/index.html"
+            "url": "file:///${workspaceFolder}/index.html"
         }
     ]
 }
