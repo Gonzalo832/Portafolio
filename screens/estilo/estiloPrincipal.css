@@ -1,0 +1,6 @@
+@layer base, estructura, secciones, animaciones;
+
+@import url("base.css") layer(base);
+@import url("estructura.css") layer(estructura);
+@import url("secciones.css") layer(secciones);
+@import url("animaciones.css") layer(animaciones);

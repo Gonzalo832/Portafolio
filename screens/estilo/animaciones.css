@@ -1,0 +1,38 @@
+@media (prefers-reduced-motion: no-preference) {
+    .entrada { animation: aparecer 580ms cubic-bezier(.21, .66, .36, 1) backwards; }
+    .retrato.entrada,
+    .perfil-imagen.entrada,
+    .perfil-info.entrada {
+        animation-name: aparecer-destacado;
+        animation-duration: 780ms;
+    }
+    .retrato.entrada { animation-delay: 140ms; }
+    .perfil-info.entrada { animation-delay: 90ms; }
+    .proyectos-grid > :nth-child(even).entrada { animation-delay: 85ms; }
+
+    .boton, .contacto-lista a, .proyecto {
+        transition: transform 200ms ease, box-shadow 200ms ease, background-color 200ms ease, border-color 200ms ease;
+    }
+    .proyecto-media img { transition: transform 300ms ease; }
+
+    .boton:focus-visible, .contacto-lista a:focus-visible { transform: translateY(-2px); }
+
+    @media (hover: hover) {
+        .boton:hover, .contacto-lista a:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 18px -12px rgb(26 27 43 / 40%);
+        }
+        .proyecto:hover { transform: translateY(-5px); box-shadow: var(--sombra); }
+        .proyecto:hover .proyecto-media img { transform: scale(1.025); }
+    }
+
+    @keyframes aparecer {
+        from { opacity: 0; translate: 0 20px; }
+        to { opacity: 1; translate: 0 0; }
+    }
+
+    @keyframes aparecer-destacado {
+        from { opacity: 0; translate: 0 40px; scale: .96; }
+        to { opacity: 1; translate: 0 0; scale: 1; }
+    }
+}
